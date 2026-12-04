@@ -83,14 +83,6 @@ for char, code in huffman_codes.items():
 
 ```
 ## Output:
-
-### Print the characters and its huffmancode
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 <img width="286" height="282" alt="image" src="https://github.com/user-attachments/assets/af82c6ec-b78a-4376-a74b-0bb3a20cc0f2" />
 
 
