@@ -11,6 +11,7 @@ To implement Huffman coding to compress the data using Python.
 ### Step1:
 <br>
 
+Get the input string.
 
 ### Step2:
 <br>
